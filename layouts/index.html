@@ -45,7 +45,8 @@
       </div>
     </section>
 
-    {{/* Newsletter Section */}}
+    {{/* Newsletter Section：只有发了周刊文章才显示 */}}
+    {{ if where .Site.RegularPages "Section" "newsletter" }}
     <section class="pt-8">
       <div class="flex justify-between items-center mb-6">
         <h2 class="text-2xl font-bold">周刊</h2>
@@ -73,7 +74,7 @@
         {{ end }}
       </div>
     </section>
-  </div>
+    {{ end }}
 
     {{/* Tutorial Section */}}
     <section class="pt-8">
@@ -103,5 +104,6 @@
         {{ end }}
       </div>
     </section>
+  </div>
 
 {{ end }} 
