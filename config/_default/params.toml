@@ -41,7 +41,7 @@ smartTOCHideUnfocusedChildren = false
 [homepage]
   layout = "custom" # valid options: page, profile, hero, card, background, custom
   # homepageImage = "/img/iceland.jpg" # used in: hero, and card
-  showRecent = true
+  showRecent = false # 关掉首页「本期推荐」，避免首屏挂着旧文章；有新文章后可改回 true
   showRecentItems = 1
   showMoreLink = false
   showMoreLinkDest = "" # 跳转到所有内容页

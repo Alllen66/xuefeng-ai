@@ -9,20 +9,20 @@ title = "学锋 xuefeng"
   rtl = false
   dateFormat = "2006-01-02"
   logo = "img/avatar_capy_logo.png"
-  description = "一个强大、轻量级的 Hugo 主题。"
+  description = "学锋 xuefeng：管着真实业务的人，怎么用 AI 干活。每周一篇 AI 工作流实战。"
 
 [params.author]
   name = "学锋 xuefeng"
   image = "img/avatar_profile_capy.png"
-  headline = "用产品思维解锁 AI，用 AI 再造产品。欢迎一起冲浪 🚤"
-  bio = "用产品思维解锁 AI，用 AI 再造产品。欢迎一起冲浪 🚤"
+  headline = "管着真实业务的人，怎么用 AI 干活"
+  bio = "运营与产品负责人。用产品思维解锁 AI，用 AI 再造产品，每周分享一个用 AI 提效的真实工作流。"
   links = [
+    { gongzhonghao = "/gongzhonghao/" },
+    { xiaohongshu = "https://www.xiaohongshu.com/user/profile/5791000e50c4b420d97809da" },
     { x-twitter = "https://x.com/ailen_xuefeng" },
     { github = "https://github.com/Alllen66" },
-    { youtube = "https://www.youtube.com/@xuefeng_ai" },
-    { bilibili = "https://space.bilibili.com/487999630" },
-    { xiaohongshu = "https://www.xiaohongshu.com/user/profile/5791000e50c4b420d97809da" },
-    { wechat = "/wechat/" },
-    { gongzhonghao = "/gongzhonghao/" },
     { jike = "/jike/" },
+    { wechat = "/wechat/" },
+    { bilibili = "https://space.bilibili.com/487999630" },
+    { youtube = "https://www.youtube.com/@xuefeng_ai" },
   ]
